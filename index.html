@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Page Heading -->
+        <header class="header">
+            <h1>Welcome to Paul's Website</h1>
+        </header>
+
+        <!-- Image Carousel -->
+        <div class="carousel-container">
+            <div class="carousel">
+                <img src="images/people-names.png" alt="Carousel Image 1" class="carousel-image active">
+                <img src="images/zoom-names.png" alt="Carousel Image 2" class="carousel-image">
+            </div>
+            
+            <!-- Carousel Controls -->
+            <button class="carousel-button prev" onclick="changeSlide(-1)">❮</button>
+            <button class="carousel-button next" onclick="changeSlide(1)">❯</button>
+            
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <span class="indicator active" onclick="currentSlide(0)"></span>
+                <span class="indicator" onclick="currentSlide(1)"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
